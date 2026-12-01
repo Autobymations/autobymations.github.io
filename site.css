@@ -24,6 +24,12 @@
   --display: "Archivo Black", "Inter", sans-serif; --radius: 4px;
 }
 
+.t-actualization {
+  --bg: #E4ECE2; --panel: #EEF3EC; --line: #C9D7C6; --fg: #1F4D3A; --muted: #4F6B5D;
+  --accent: #F0684D; --accent-ink: #FFF4E8; --accent2: #1F4D3A;
+  --display: "Archivo Black", "Inter", sans-serif; --radius: 12px;
+  color-scheme: light;
+}
 .t-tactics {
   --bg: #06120D; --panel: #0b1d15; --line: #0F3A26; --fg: #d9f7e6; --muted: #7fb89a;
   --accent: #39FF88; --accent-ink: #06120D; --accent2: #4DA3FF;
