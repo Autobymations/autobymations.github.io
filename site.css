@@ -24,9 +24,32 @@
   --display: "Archivo Black", "Inter", sans-serif; --radius: 4px;
 }
 
+.t-tactics {
+  --bg: #06120D; --panel: #0b1d15; --line: #0F3A26; --fg: #d9f7e6; --muted: #7fb89a;
+  --accent: #39FF88; --accent-ink: #06120D; --accent2: #4DA3FF;
+  --display: "Share Tech Mono", ui-monospace, monospace; --radius: 2px;
+}
+.t-sales {
+  --bg: #E9DCC0; --panel: #f3e9d2; --line: #c9b68f; --fg: #2A2118; --muted: #6b5a44;
+  --accent: #A3302A; --accent-ink: #f6efdf; --accent2: #3E5A7A;
+  --display: "IM Fell English SC", Georgia, serif; --body: "IM Fell English", Georgia, serif; --radius: 2px;
+  color-scheme: light;
+}
+.t-german {
+  --bg: #F5EEDC; --panel: #fbf6ea; --line: #ddd0b4; --fg: #2A2520; --muted: #7a6f60;
+  --accent: #2F6FD6; --accent-ink: #ffffff; --accent2: #C2362C;
+  --display: "Libre Baskerville", Georgia, serif; --body: "Libre Baskerville", Georgia, serif; --radius: 6px;
+  color-scheme: light;
+}
+
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 var(--body); }
+body.t-tactics {
+  background-image: linear-gradient(#0F3A26 1px, transparent 1px), linear-gradient(90deg, #0F3A26 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.t-sales .tagline, .t-german .tagline { font-style: italic; }
 body.t-believe {
   background-image: linear-gradient(#1F2729 1px, transparent 1px), linear-gradient(90deg, #1F2729 1px, transparent 1px);
   background-size: 40px 40px;
